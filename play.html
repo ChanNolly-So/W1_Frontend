@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quiz</title>
+    <link rel="stylesheet" href="../../style.css" />
+    <script defer src="play.js"></script>
+  </head>
+  <body>
+   
+  <header>
+  <nav class="navbar">
+    <a  class="logo"> 
+      <img src="logo.png" alt="Quiz App Logo" class="logo-img" > Quiz App
+    </a>
+
+    <div class="nav-links">
+      <a href="edit.html">Edit Quiz</a>
+      <a href="play.html" >Play Quiz</a>
+    </div>
+  </nav>
+</header>
+    <div id="start" style="display: none">Start Quiz!</div>
+
+    <div id="quiz">
+      <div id="question">QQQQQQQQ</div>
+
+      <div id="choices">
+        <div class="choice" id="A" onclick="checkAnswer('A')">AAAA</div>
+        <div class="choice" id="B" onclick="checkAnswer('B')">BBBB</div>
+        <div class="choice" id="C" onclick="checkAnswer('C')">CCCC</div>
+        <div class="choice" id="D" onclick="checkAnswer('C')">DD</div>
+      </div>
+    </div>
+    <div id="score" style="display: none"></div>
+  </body>
+</html>
